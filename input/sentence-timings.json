@@ -1,0 +1,2922 @@
+[
+ {
+  "text": "Cell Injury.",
+  "para": 0,
+  "para_end": true,
+  "start": 0.0,
+  "end": 0.767,
+  "segs": 1
+ },
+ {
+  "text": "Cell holo body r structural and functional unit.",
+  "para": 1,
+  "para_end": false,
+  "start": 1.499,
+  "end": 4.123,
+  "segs": 1
+ },
+ {
+  "text": "Normal cell ekta stable internal environment maintain kore, etake bole homeostasis.",
+  "para": 1,
+  "para_end": false,
+  "start": 4.627,
+  "end": 9.909,
+  "segs": 1
+ },
+ {
+  "text": "Stress ashle cell prothome nijeke adjust kore.",
+  "para": 1,
+  "para_end": false,
+  "start": 10.48,
+  "end": 12.919,
+  "segs": 1
+ },
+ {
+  "text": "Stress beshi hole ba damaging agent ashle cell er structure and function noshto hote shuru kore.",
+  "para": 1,
+  "para_end": false,
+  "start": 13.446,
+  "end": 18.139,
+  "segs": 1
+ },
+ {
+  "text": "Ei process tai cell injury.",
+  "para": 1,
+  "para_end": true,
+  "start": 18.39,
+  "end": 20.07,
+  "segs": 1
+ },
+ {
+  "text": "Cell injury bujhte hole char ta structure er kaj porishkar thakte hobe: cell membrane, mitochondria, lysosome ar nucleus.",
+  "para": 2,
+  "para_end": false,
+  "start": 20.425,
+  "end": 26.445,
+  "segs": 3
+ },
+ {
+  "text": "Membrane cell ke baire theke alada rakhe, mitochondria A T P toiri kore, lysosome digestion kore, nucleus e D N A thake.",
+  "para": 2,
+  "para_end": true,
+  "start": 26.756,
+  "end": 34.318,
+  "segs": 2
+ },
+ {
+  "text": "Definition of Cell Injury.",
+  "para": 3,
+  "para_end": true,
+  "start": 34.717,
+  "end": 35.873,
+  "segs": 1
+ },
+ {
+  "text": "Chhoto stress e cell adjust kore ney, etake bole adaptation.",
+  "para": 4,
+  "para_end": false,
+  "start": 36.858,
+  "end": 40.514,
+  "segs": 2
+ },
+ {
+  "text": "Stress adaptation er limit par hoye gele cell injury shuru hoy.",
+  "para": 4,
+  "para_end": true,
+  "start": 40.98,
+  "end": 45.72,
+  "segs": 2
+ },
+ {
+  "text": "Definition ta hubohu mone rakhte hobe.",
+  "para": 5,
+  "para_end": true,
+  "start": 46.329,
+  "end": 48.387,
+  "segs": 1
+ },
+ {
+  "text": "If the limits of adaptive responses are exceeded or if cells are exposed to damaging insults, deprived of critical nutrients, or compromised by mutations that affect essential cellular functions, a sequence of events follows that is termed cell injury.",
+  "para": 6,
+  "para_end": true,
+  "start": 48.685,
+  "end": 62.624,
+  "segs": 2
+ },
+ {
+  "text": "Definition e char ta condition ache.",
+  "para": 7,
+  "para_end": false,
+  "start": 63.146,
+  "end": 65.152,
+  "segs": 1
+ },
+ {
+  "text": "Ek, adaptive response er limit exceed kora.",
+  "para": 7,
+  "para_end": false,
+  "start": 65.629,
+  "end": 68.208,
+  "segs": 2
+ },
+ {
+  "text": "Dui, damaging insult, mane khotikor agent er exposure.",
+  "para": 7,
+  "para_end": false,
+  "start": 68.49,
+  "end": 71.663,
+  "segs": 1
+ },
+ {
+  "text": "Tin, critical nutrient er deprivation.",
+  "para": 7,
+  "para_end": false,
+  "start": 72.145,
+  "end": 74.176,
+  "segs": 1
+ },
+ {
+  "text": "Char, essential cellular function noshto kore emon mutation.",
+  "para": 7,
+  "para_end": true,
+  "start": 74.556,
+  "end": 77.843,
+  "segs": 1
+ },
+ {
+  "text": "Example diye bujhte hobe.",
+  "para": 8,
+  "para_end": false,
+  "start": 78.49,
+  "end": 79.897,
+  "segs": 1
+ },
+ {
+  "text": "Hypertension e heart er cell boro hoye adjust kore, eta adaptation.",
+  "para": 8,
+  "para_end": false,
+  "start": 80.157,
+  "end": 83.657,
+  "segs": 2
+ },
+ {
+  "text": "Kintu coronary artery bondho hoye gele myocardial cell ar adjust korte pare na, tokhon injury shuru hoy.",
+  "para": 8,
+  "para_end": false,
+  "start": 84.182,
+  "end": 89.863,
+  "segs": 2
+ },
+ {
+  "text": "Cyanide poisoning e damaging insult, starvation e nutrient deprivation, ar genetic disease e mutation diye injury hoy.",
+  "para": 8,
+  "para_end": true,
+  "start": 90.224,
+  "end": 96.657,
+  "segs": 2
+ },
+ {
+  "text": "Mane cell prothome bachar chesta kore.",
+  "para": 9,
+  "para_end": false,
+  "start": 97.22,
+  "end": 99.395,
+  "segs": 1
+ },
+ {
+  "text": "Chesta fail korlei injury.",
+  "para": 9,
+  "para_end": false,
+  "start": 99.927,
+  "end": 101.157,
+  "segs": 1
+ },
+ {
+  "text": "Injury halka hole reversible, severe hole irreversible, shesh porjonto cell death.",
+  "para": 9,
+  "para_end": true,
+  "start": 101.664,
+  "end": 104.642,
+  "segs": 1
+ },
+ {
+  "text": "Definition er prottek condition alada kore bujhte hobe.",
+  "para": 10,
+  "para_end": false,
+  "start": 104.953,
+  "end": 106.082,
+  "segs": 1
+ },
+ {
+  "text": "Adaptive response exceed kora mane stress eto beshi je cell er adjustment diye kaj hocche na.",
+  "para": 10,
+  "para_end": false,
+  "start": 106.46,
+  "end": 109.134,
+  "segs": 1
+ },
+ {
+  "text": "Damaging insult mane toxin, infection ba physical agent diye direct damage.",
+  "para": 10,
+  "para_end": false,
+  "start": 109.772,
+  "end": 114.26,
+  "segs": 1
+ },
+ {
+  "text": "Nutrient deprivation mane oxygen, glucose ba essential nutrient er ovab.",
+  "para": 10,
+  "para_end": false,
+  "start": 114.955,
+  "end": 119.13,
+  "segs": 1
+ },
+ {
+  "text": "Mutation mane gene er abnormality diye essential protein ba enzyme noshto howa.",
+  "para": 10,
+  "para_end": false,
+  "start": 120.292,
+  "end": 124.347,
+  "segs": 1
+ },
+ {
+  "text": "Char ta condition er jekono ekta holei injury shuru hote pare, abar ekadhik condition ekshatheo thakte pare.",
+  "para": 10,
+  "para_end": false,
+  "start": 125.226,
+  "end": 129.553,
+  "segs": 1
+ },
+ {
+  "text": "Jemon ischaemia te oxygen deprivation o ache, nutrient deprivation o ache.",
+  "para": 10,
+  "para_end": true,
+  "start": 130.4,
+  "end": 139.941,
+  "segs": 1
+ },
+ {
+  "text": "Causes of Cell Injury.",
+  "para": 11,
+  "para_end": true,
+  "start": 140.913,
+  "end": 142.233,
+  "segs": 1
+ },
+ {
+  "text": "Mot shat ta category te causes sajano ache.",
+  "para": 12,
+  "para_end": false,
+  "start": 143.308,
+  "end": 145.802,
+  "segs": 1
+ },
+ {
+  "text": "Prottek category r sathe clinical example mone rakhte hobe.",
+  "para": 12,
+  "para_end": true,
+  "start": 146.317,
+  "end": 149.001,
+  "segs": 1
+ },
+ {
+  "text": "Prothom, oxygen deprivation.",
+  "para": 13,
+  "para_end": false,
+  "start": 150.05,
+  "end": 151.742,
+  "segs": 2
+ },
+ {
+  "text": "Hypoxia mane tissue te oxygen kom.",
+  "para": 13,
+  "para_end": false,
+  "start": 152.621,
+  "end": 154.593,
+  "segs": 1
+ },
+ {
+  "text": "Pneumonia ba heart failure e blood e oxygen kom jay.",
+  "para": 13,
+  "para_end": false,
+  "start": 155.252,
+  "end": 157.895,
+  "segs": 1
+ },
+ {
+  "text": "Anaemia te haemoglobin kom bole oxygen carrying capacity kome.",
+  "para": 13,
+  "para_end": false,
+  "start": 158.547,
+  "end": 161.745,
+  "segs": 1
+ },
+ {
+  "text": "Carbon monoxide poisoning eo tissue oxygen pay na.",
+  "para": 13,
+  "para_end": true,
+  "start": 162.365,
+  "end": 165.063,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemia mane tissue te blood supply kom ba bondho.",
+  "para": 14,
+  "para_end": false,
+  "start": 165.702,
+  "end": 168.894,
+  "segs": 2
+ },
+ {
+  "text": "Coronary artery te thrombus hole myocardial ischaemia hoy.",
+  "para": 14,
+  "para_end": false,
+  "start": 169.56,
+  "end": 172.576,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemia te oxygen o kome, nutrient o kome, metabolite o jome jay.",
+  "para": 14,
+  "para_end": true,
+  "start": 173.039,
+  "end": 176.697,
+  "segs": 1
+ },
+ {
+  "text": "Ditiyo, physical agents: trauma, burn, frostbite, radiation, electric shock.",
+  "para": 15,
+  "para_end": true,
+  "start": 177.735,
+  "end": 183.562,
+  "segs": 3
+ },
+ {
+  "text": "Tritiyo, chemical agents and drugs: arsenic, cyanide, mercury, pesticide, carbon monoxide, asbestos, alcohol, ar drug er toxic effect.",
+  "para": 16,
+  "para_end": true,
+  "start": 184.709,
+  "end": 195.049,
+  "segs": 7
+ },
+ {
+  "text": "Choturtho, infectious agents: virus, bacteria, fungi, parasite.",
+  "para": 17,
+  "para_end": true,
+  "start": 196.036,
+  "end": 201.005,
+  "segs": 3
+ },
+ {
+  "text": "Pancham, immunologic reactions.",
+  "para": 18,
+  "para_end": false,
+  "start": 201.946,
+  "end": 203.959,
+  "segs": 2
+ },
+ {
+  "text": "Autoimmune disease e immune system nijer tissue ke damage kore.",
+  "para": 18,
+  "para_end": false,
+  "start": 204.366,
+  "end": 207.577,
+  "segs": 1
+ },
+ {
+  "text": "Abar external agent er against eo immune reaction hote pare.",
+  "para": 18,
+  "para_end": true,
+  "start": 207.947,
+  "end": 210.876,
+  "segs": 1
+ },
+ {
+  "text": "Shostho, genetic abnormalities: Down syndrome, sickle cell anaemia.",
+  "para": 19,
+  "para_end": true,
+  "start": 211.554,
+  "end": 216.565,
+  "segs": 4
+ },
+ {
+  "text": "Saptam, nutritional imbalances.",
+  "para": 20,
+  "para_end": false,
+  "start": 217.508,
+  "end": 219.805,
+  "segs": 2
+ },
+ {
+  "text": "Protein ba vitamin deficiency te cell injury hoy.",
+  "para": 20,
+  "para_end": false,
+  "start": 220.638,
+  "end": 222.942,
+  "segs": 1
+ },
+ {
+  "text": "Abar excess nutrition e obesity ar atherosclerosis hoy.",
+  "para": 20,
+  "para_end": true,
+  "start": 223.424,
+  "end": 226.363,
+  "segs": 1
+ },
+ {
+  "text": "Sequence ta mone rakhte hobe: Oxygen deprivation, Physical, Chemical, Infectious, Immunologic, Genetic, Nutritional.",
+  "para": 21,
+  "para_end": true,
+  "start": 227.412,
+  "end": 236.001,
+  "segs": 8
+ },
+ {
+  "text": "Causes er moddhe oxygen deprivation shobcheye common ebong important.",
+  "para": 22,
+  "para_end": false,
+  "start": 236.642,
+  "end": 240.54,
+  "segs": 2
+ },
+ {
+  "text": "Karon beshir bhag cell A T P production er jonno oxygen er upor dependent.",
+  "para": 22,
+  "para_end": false,
+  "start": 240.981,
+  "end": 244.289,
+  "segs": 1
+ },
+ {
+  "text": "Physical agent direct structure damage kore.",
+  "para": 22,
+  "para_end": false,
+  "start": 245.14,
+  "end": 247.094,
+  "segs": 1
+ },
+ {
+  "text": "Chemical agent enzyme ba membrane damage kore.",
+  "para": 22,
+  "para_end": false,
+  "start": 247.536,
+  "end": 249.779,
+  "segs": 1
+ },
+ {
+  "text": "Infectious agent toxin diye ba direct invasion diye damage kore.",
+  "para": 22,
+  "para_end": false,
+  "start": 250.542,
+  "end": 253.773,
+  "segs": 1
+ },
+ {
+  "text": "Immunologic reaction e nijer immune system i tissue damage kore.",
+  "para": 22,
+  "para_end": false,
+  "start": 254.208,
+  "end": 257.791,
+  "segs": 1
+ },
+ {
+  "text": "Genetic abnormality te abnormal protein toiri hoy.",
+  "para": 22,
+  "para_end": false,
+  "start": 258.304,
+  "end": 260.968,
+  "segs": 1
+ },
+ {
+  "text": "Nutritional imbalance e deficiency te cell function kome, excess e metabolic disease hoy.",
+  "para": 22,
+  "para_end": false,
+  "start": 261.239,
+  "end": 266.954,
+  "segs": 2
+ },
+ {
+  "text": "Tai cause jai hok, shesh porjonto damage hoy membrane, mitochondria, protein ba D N A te.",
+  "para": 22,
+  "para_end": true,
+  "start": 267.288,
+  "end": 272.237,
+  "segs": 3
+ },
+ {
+  "text": "Hypoxia vs Ischaemia.",
+  "para": 23,
+  "para_end": true,
+  "start": 272.568,
+  "end": 273.804,
+  "segs": 1
+ },
+ {
+  "text": "Hypoxia ar ischaemia ek jinish na.",
+  "para": 24,
+  "para_end": false,
+  "start": 274.723,
+  "end": 276.52,
+  "segs": 1
+ },
+ {
+  "text": "Difference ta porishkar thakte hobe.",
+  "para": 24,
+  "para_end": true,
+  "start": 277.298,
+  "end": 279.635,
+  "segs": 1
+ },
+ {
+  "text": "Hypoxia te shudhu oxygen kome, blood flow thake.",
+  "para": 25,
+  "para_end": false,
+  "start": 279.944,
+  "end": 281.667,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemia te blood flow i kome ba bondho hoy.",
+  "para": 25,
+  "para_end": true,
+  "start": 282.2,
+  "end": 288.403,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemia beshi dangerous, karon tin ta.",
+  "para": 26,
+  "para_end": true,
+  "start": 288.995,
+  "end": 291.486,
+  "segs": 1
+ },
+ {
+  "text": "Ek, hypoxia te oxygen kome.",
+  "para": 27,
+  "para_end": false,
+  "start": 292.448,
+  "end": 294.925,
+  "segs": 2
+ },
+ {
+  "text": "Ischaemia te oxygen ebong nutrient, duitai kome.",
+  "para": 27,
+  "para_end": true,
+  "start": 295.216,
+  "end": 298.452,
+  "segs": 1
+ },
+ {
+  "text": "Dui, hypoxia te anaerobic glycolysis diye kichu A T P toiri hote pare.",
+  "para": 28,
+  "para_end": false,
+  "start": 299.34,
+  "end": 303.828,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemia te substrate ashe na bole aerobic ebong anaerobic, dui pathway i bondho hoye jay.",
+  "para": 28,
+  "para_end": true,
+  "start": 304.669,
+  "end": 310.044,
+  "segs": 1
+ },
+ {
+  "text": "Tin, ischaemia te metabolic waste product tissue te jome jay.",
+  "para": 29,
+  "para_end": false,
+  "start": 310.821,
+  "end": 314.295,
+  "segs": 2
+ },
+ {
+  "text": "Hypoxia te blood flow thakay waste product shore jay.",
+  "para": 29,
+  "para_end": true,
+  "start": 314.626,
+  "end": 317.348,
+  "segs": 1
+ },
+ {
+  "text": "Tai ischaemia te injury druto hoy ebong severe hoy.",
+  "para": 30,
+  "para_end": false,
+  "start": 317.984,
+  "end": 320.978,
+  "segs": 1
+ },
+ {
+  "text": "Myocardial infarction ar cerebral infarction er mul karon ischaemia.",
+  "para": 30,
+  "para_end": true,
+  "start": 321.381,
+  "end": 325.737,
+  "segs": 1
+ },
+ {
+  "text": "Types of Cell Injury.",
+  "para": 31,
+  "para_end": true,
+  "start": 326.596,
+  "end": 327.537,
+  "segs": 1
+ },
+ {
+  "text": "Severity onujayi cell injury dui prokar: reversible ebong irreversible.",
+  "para": 32,
+  "para_end": true,
+  "start": 328.364,
+  "end": 332.831,
+  "segs": 3
+ },
+ {
+  "text": "Reversible injury te cause shoriye dile cell normal obosthay fire ashte pare.",
+  "para": 33,
+  "para_end": false,
+  "start": 333.257,
+  "end": 337.562,
+  "segs": 1
+ },
+ {
+  "text": "Morphology te reversible injury te dekha jay cellular swelling ebong fatty change.",
+  "para": 33,
+  "para_end": true,
+  "start": 338.338,
+  "end": 342.826,
+  "segs": 1
+ },
+ {
+  "text": "Irreversible injury te cause shoriye dileo cell ar recover kore na.",
+  "para": 34,
+  "para_end": false,
+  "start": 343.193,
+  "end": 347.0,
+  "segs": 1
+ },
+ {
+  "text": "Morphology te dekha jay necrosis ebong apoptosis.",
+  "para": 34,
+  "para_end": true,
+  "start": 347.649,
+  "end": 350.615,
+  "segs": 1
+ },
+ {
+  "text": "Example: ischaemic myocardial cell prothome reversible thake.",
+  "para": 35,
+  "para_end": false,
+  "start": 351.181,
+  "end": 355.218,
+  "segs": 4
+ },
+ {
+  "text": "Somoy moto blood flow restore hole cell bache.",
+  "para": 35,
+  "para_end": false,
+  "start": 355.728,
+  "end": 358.092,
+  "segs": 1
+ },
+ {
+  "text": "Deri hole irreversible injury hoye myocardial infarction hoy.",
+  "para": 35,
+  "para_end": true,
+  "start": 358.416,
+  "end": 362.042,
+  "segs": 1
+ },
+ {
+  "text": "Hypoxia ebong ischaemia r difference clinical e khub important.",
+  "para": 36,
+  "para_end": false,
+  "start": 362.978,
+  "end": 366.377,
+  "segs": 1
+ },
+ {
+  "text": "Anaemia ba pneumonia te hypoxia hoy, treatment holo oxygen supply barano.",
+  "para": 36,
+  "para_end": false,
+  "start": 366.724,
+  "end": 371.433,
+  "segs": 2
+ },
+ {
+  "text": "Coronary thrombosis e ischaemia hoy, treatment holo blood flow restore kora.",
+  "para": 36,
+  "para_end": false,
+  "start": 371.776,
+  "end": 376.24,
+  "segs": 2
+ },
+ {
+  "text": "Dui obosthay i A T P kome, kintu ischaemia te nutrient deprivation ebong waste accumulation thakay damage druto hoy.",
+  "para": 36,
+  "para_end": false,
+  "start": 376.904,
+  "end": 383.442,
+  "segs": 1
+ },
+ {
+  "text": "Tai diagnosis ebong treatment, dui khetrei difference ta bujhte hobe.",
+  "para": 36,
+  "para_end": true,
+  "start": 384.141,
+  "end": 387.34,
+  "segs": 1
+ },
+ {
+  "text": "Fatty Change, Cellular Swelling, Cell Death.",
+  "para": 37,
+  "para_end": true,
+  "start": 387.765,
+  "end": 391.296,
+  "segs": 3
+ },
+ {
+  "text": "Fatty change mane cell er bhetore triglyceride jome jawa.",
+  "para": 38,
+  "para_end": false,
+  "start": 391.677,
+  "end": 394.479,
+  "segs": 1
+ },
+ {
+  "text": "Hoy liver, heart, muscle ar kidney te.",
+  "para": 38,
+  "para_end": false,
+  "start": 394.804,
+  "end": 397.542,
+  "segs": 2
+ },
+ {
+  "text": "Alcoholic liver disease e fatty change common.",
+  "para": 38,
+  "para_end": true,
+  "start": 397.784,
+  "end": 400.339,
+  "segs": 1
+ },
+ {
+  "text": "Cellular swelling holo cell injury r earliest manifestation.",
+  "para": 39,
+  "para_end": false,
+  "start": 401.155,
+  "end": 404.319,
+  "segs": 1
+ },
+ {
+  "text": "Karon holo A T P depletion.",
+  "para": 39,
+  "para_end": false,
+  "start": 404.792,
+  "end": 406.544,
+  "segs": 1
+ },
+ {
+  "text": "A T P komle sodium-potassium pump kaj kore na.",
+  "para": 39,
+  "para_end": false,
+  "start": 406.998,
+  "end": 409.458,
+  "segs": 1
+ },
+ {
+  "text": "Sodium ebong water cell er bhetore dhuke, potassium beriye jay.",
+  "para": 39,
+  "para_end": false,
+  "start": 410.101,
+  "end": 413.518,
+  "segs": 3
+ },
+ {
+  "text": "Fol e cell fule othe.",
+  "para": 39,
+  "para_end": true,
+  "start": 413.869,
+  "end": 414.874,
+  "segs": 1
+ },
+ {
+  "text": "A T P komte pare hypoxia, mitochondrial damage, radiation ba toxin er karone.",
+  "para": 40,
+  "para_end": true,
+  "start": 415.788,
+  "end": 420.58,
+  "segs": 1
+ },
+ {
+  "text": "Irreversible injury mane cell death.",
+  "para": 41,
+  "para_end": false,
+  "start": 421.55,
+  "end": 423.608,
+  "segs": 1
+ },
+ {
+  "text": "Principal type dui ta: necrosis ebong apoptosis.",
+  "para": 41,
+  "para_end": true,
+  "start": 424.237,
+  "end": 426.954,
+  "segs": 2
+ },
+ {
+  "text": "Necrosis e cell membrane bhenge jay, cellular content baire beriye ashe, tai inflammation hoy.",
+  "para": 42,
+  "para_end": false,
+  "start": 427.693,
+  "end": 432.644,
+  "segs": 2
+ },
+ {
+  "text": "Apoptosis holo programmed cell death, membrane intact thake, inflammation hoy na.",
+  "para": 42,
+  "para_end": true,
+  "start": 433.401,
+  "end": 440.217,
+  "segs": 4
+ },
+ {
+  "text": "Echhara ache necroptosis, morphology necrosis er moto kintu genetically controlled.",
+  "para": 43,
+  "para_end": false,
+  "start": 441.084,
+  "end": 445.596,
+  "segs": 1
+ },
+ {
+  "text": "Pyroptosis hoy microbe-infected cell e.",
+  "para": 43,
+  "para_end": false,
+  "start": 446.16,
+  "end": 448.137,
+  "segs": 1
+ },
+ {
+  "text": "Ferroptosis hoy iron-dependent lipid peroxidation diye.",
+  "para": 43,
+  "para_end": true,
+  "start": 448.679,
+  "end": 451.386,
+  "segs": 1
+ },
+ {
+  "text": "Fatty change ebong cellular swelling er difference porishkar thakte hobe.",
+  "para": 44,
+  "para_end": false,
+  "start": 452.426,
+  "end": 455.661,
+  "segs": 1
+ },
+ {
+  "text": "Cellular swelling hoy water accumulation diye, karon sodium-potassium pump fail kore.",
+  "para": 44,
+  "para_end": false,
+  "start": 456.224,
+  "end": 460.485,
+  "segs": 2
+ },
+ {
+  "text": "Fatty change hoy triglyceride accumulation diye, karon lipid metabolism noshto hoy.",
+  "para": 44,
+  "para_end": false,
+  "start": 461.146,
+  "end": 465.291,
+  "segs": 1
+ },
+ {
+  "text": "Dui tai reversible injury r manifestation, kintu mechanism alada.",
+  "para": 44,
+  "para_end": false,
+  "start": 465.856,
+  "end": 469.052,
+  "segs": 1
+ },
+ {
+  "text": "Necrosis ebong apoptosis er difference o mone rakhte hobe.",
+  "para": 44,
+  "para_end": false,
+  "start": 469.697,
+  "end": 472.17,
+  "segs": 1
+ },
+ {
+  "text": "Necrosis e membrane rupture ebong inflammation hoy.",
+  "para": 44,
+  "para_end": false,
+  "start": 472.758,
+  "end": 475.358,
+  "segs": 1
+ },
+ {
+  "text": "Apoptosis e membrane intact thake, inflammation hoy na, ebong process ta genetically controlled.",
+  "para": 44,
+  "para_end": true,
+  "start": 475.579,
+  "end": 480.283,
+  "segs": 2
+ },
+ {
+  "text": "Cellular Responses to Injury.",
+  "para": 45,
+  "para_end": true,
+  "start": 481.15,
+  "end": 482.653,
+  "segs": 1
+ },
+ {
+  "text": "Stress ashle cell prothome adaptation kore.",
+  "para": 46,
+  "para_end": false,
+  "start": 483.435,
+  "end": 485.41,
+  "segs": 1
+ },
+ {
+  "text": "Char rokom adaptation: hyperplasia mane cell number bare, hypertrophy mane cell size bare, atrophy mane cell size kome, metaplasia mane ek type cell onno type e change hoy.",
+  "para": 46,
+  "para_end": true,
+  "start": 485.956,
+  "end": 495.759,
+  "segs": 4
+ },
+ {
+  "text": "Hypertension e left ventricle er cell hypertrophy kore.",
+  "para": 47,
+  "para_end": false,
+  "start": 496.486,
+  "end": 499.008,
+  "segs": 1
+ },
+ {
+  "text": "Stress aro barle adaptation fail kore, cell injury hoy.",
+  "para": 47,
+  "para_end": false,
+  "start": 499.462,
+  "end": 502.442,
+  "segs": 2
+ },
+ {
+  "text": "Injury severe hole cell death hoy.",
+  "para": 47,
+  "para_end": true,
+  "start": 503.03,
+  "end": 504.836,
+  "segs": 1
+ },
+ {
+  "text": "Mane sequence holo: normal cell, stress, adaptation, injury, death.",
+  "para": 48,
+  "para_end": false,
+  "start": 505.341,
+  "end": 507.529,
+  "segs": 1
+ },
+ {
+  "text": "Eta ekta spectrum.",
+  "para": 48,
+  "para_end": false,
+  "start": 507.768,
+  "end": 508.354,
+  "segs": 1
+ },
+ {
+  "text": "Disease er severity bujhte hole cell kon stage e ache, seta bujhte hobe.",
+  "para": 48,
+  "para_end": true,
+  "start": 508.654,
+  "end": 510.835,
+  "segs": 3
+ },
+ {
+  "text": "Adaptation reversible.",
+  "para": 49,
+  "para_end": false,
+  "start": 511.525,
+  "end": 515.683,
+  "segs": 1
+ },
+ {
+  "text": "Injury o prothome reversible thakte pare.",
+  "para": 49,
+  "para_end": false,
+  "start": 516.348,
+  "end": 519.537,
+  "segs": 1
+ },
+ {
+  "text": "Kintu injury beshi somoy cholle irreversible hoye jay.",
+  "para": 49,
+  "para_end": true,
+  "start": 519.809,
+  "end": 522.842,
+  "segs": 1
+ },
+ {
+  "text": "Sub-cellular Responses.",
+  "para": 50,
+  "para_end": true,
+  "start": 524.009,
+  "end": 525.526,
+  "segs": 1
+ },
+ {
+  "text": "Cell er bhetore organelle level eo change hote pare.",
+  "para": 51,
+  "para_end": false,
+  "start": 525.844,
+  "end": 528.669,
+  "segs": 1
+ },
+ {
+  "text": "Etai sub-cellular response.",
+  "para": 51,
+  "para_end": true,
+  "start": 528.918,
+  "end": 530.675,
+  "segs": 1
+ },
+ {
+  "text": "Prothom, lysosome er kaj.",
+  "para": 52,
+  "para_end": false,
+  "start": 531.486,
+  "end": 533.461,
+  "segs": 1
+ },
+ {
+  "text": "Heterophagy te external material digest hoy.",
+  "para": 52,
+  "para_end": false,
+  "start": 533.708,
+  "end": 540.495,
+  "segs": 1
+ },
+ {
+  "text": "Neutrophil bacteria phagocytose kore heterophagy diye digest kore.",
+  "para": 52,
+  "para_end": false,
+  "start": 540.808,
+  "end": 546.664,
+  "segs": 2
+ },
+ {
+  "text": "Macrophage dead cell shoriye fele.",
+  "para": 52,
+  "para_end": false,
+  "start": 547.496,
+  "end": 550.536,
+  "segs": 1
+ },
+ {
+  "text": "Autophagy te cell nijer damaged organelle nijei digest kore.",
+  "para": 52,
+  "para_end": true,
+  "start": 550.763,
+  "end": 553.577,
+  "segs": 1
+ },
+ {
+  "text": "Ditiyo, smooth endoplasmic reticulum er hypertrophy.",
+  "para": 53,
+  "para_end": false,
+  "start": 554.441,
+  "end": 556.107,
+  "segs": 1
+ },
+ {
+  "text": "Drug metabolism barle smooth E R boro hoy.",
+  "para": 53,
+  "para_end": true,
+  "start": 556.542,
+  "end": 558.866,
+  "segs": 1
+ },
+ {
+  "text": "Tritiyo, mitochondria r change.",
+  "para": 54,
+  "para_end": false,
+  "start": 559.248,
+  "end": 560.237,
+  "segs": 1
+ },
+ {
+  "text": "Energy demand barle mitochondria r number bare, demand komle kome.",
+  "para": 54,
+  "para_end": false,
+  "start": 560.497,
+  "end": 563.319,
+  "segs": 1
+ },
+ {
+  "text": "Alcoholic liver disease e boro mitochondria dekha jay, naam mega-mitochondria.",
+  "para": 54,
+  "para_end": true,
+  "start": 563.641,
+  "end": 565.044,
+  "segs": 1
+ },
+ {
+  "text": "Choturtho, cytoskeleton er abnormality.",
+  "para": 55,
+  "para_end": false,
+  "start": 565.89,
+  "end": 568.139,
+  "segs": 1
+ },
+ {
+  "text": "Cytoskeleton cell er shape maintain kore ebong organelle ke position e rakhe.",
+  "para": 55,
+  "para_end": false,
+  "start": 568.397,
+  "end": 572.396,
+  "segs": 1
+ },
+ {
+  "text": "Cytoskeleton noshto hole cell movement ebong intracellular transport noshto hoy.",
+  "para": 55,
+  "para_end": true,
+  "start": 572.652,
+  "end": 576.884,
+  "segs": 1
+ },
+ {
+  "text": "Sub-cellular response gula cell er survival mechanism.",
+  "para": 56,
+  "para_end": false,
+  "start": 577.805,
+  "end": 583.836,
+  "segs": 1
+ },
+ {
+  "text": "Heterophagy diye external harmful material remove hoy.",
+  "para": 56,
+  "para_end": false,
+  "start": 584.173,
+  "end": 586.409,
+  "segs": 1
+ },
+ {
+  "text": "Autophagy diye damaged organelle remove hoy, jate cell bachte pare.",
+  "para": 56,
+  "para_end": false,
+  "start": 586.644,
+  "end": 587.612,
+  "segs": 1
+ },
+ {
+  "text": "Smooth E R hypertrophy diye drug metabolism bare.",
+  "para": 56,
+  "para_end": false,
+  "start": 587.867,
+  "end": 590.855,
+  "segs": 1
+ },
+ {
+  "text": "Mitochondria r number change diye energy demand adjust hoy.",
+  "para": 56,
+  "para_end": false,
+  "start": 591.219,
+  "end": 594.042,
+  "segs": 1
+ },
+ {
+  "text": "Cytoskeleton abnormality hole cell shape ebong movement noshto hoy.",
+  "para": 56,
+  "para_end": false,
+  "start": 594.296,
+  "end": 598.095,
+  "segs": 1
+ },
+ {
+  "text": "Mane organelle level er change diyeo cell stress er sathe adjust korar chesta kore, adjust fail korle injury bare.",
+  "para": 56,
+  "para_end": true,
+  "start": 598.634,
+  "end": 604.56,
+  "segs": 2
+ },
+ {
+  "text": "Reversible Cell Injury.",
+  "para": 57,
+  "para_end": true,
+  "start": 605.432,
+  "end": 606.584,
+  "segs": 1
+ },
+ {
+  "text": "Reversible cell injury mane injury ekhono emon stage e ache, cause remove korle cell recover korbe.",
+  "para": 58,
+  "para_end": true,
+  "start": 606.9,
+  "end": 612.291,
+  "segs": 1
+ },
+ {
+  "text": "Hallmark tin ta: reduced oxidative phosphorylation, A T P depletion, cellular swelling.",
+  "para": 59,
+  "para_end": true,
+  "start": 612.854,
+  "end": 618.497,
+  "segs": 2
+ },
+ {
+  "text": "Reduced oxidative phosphorylation mane mitochondria kom A T P toiri kore.",
+  "para": 60,
+  "para_end": false,
+  "start": 619.377,
+  "end": 622.972,
+  "segs": 1
+ },
+ {
+  "text": "A T P depletion mane cell er energy kom.",
+  "para": 60,
+  "para_end": false,
+  "start": 623.276,
+  "end": 625.719,
+  "segs": 1
+ },
+ {
+  "text": "Cellular swelling mane sodium ebong water dhuke cell fuleche.",
+  "para": 60,
+  "para_end": true,
+  "start": 626.298,
+  "end": 629.547,
+  "segs": 1
+ },
+ {
+  "text": "Ei stage e membrane intact thake, nucleus intact thake.",
+  "para": 61,
+  "para_end": false,
+  "start": 630.311,
+  "end": 633.506,
+  "segs": 1
+ },
+ {
+  "text": "Tai cause shoriye dile cell normal function e fire ashte pare.",
+  "para": 61,
+  "para_end": true,
+  "start": 633.877,
+  "end": 636.702,
+  "segs": 1
+ },
+ {
+  "text": "Irreversible Cell Injury.",
+  "para": 62,
+  "para_end": true,
+  "start": 637.355,
+  "end": 638.756,
+  "segs": 1
+ },
+ {
+  "text": "Irreversible cell injury mane cause remove korleo cell ar recover korbe na.",
+  "para": 63,
+  "para_end": true,
+  "start": 639.22,
+  "end": 643.088,
+  "segs": 1
+ },
+ {
+  "text": "Damage hoy tin ta jaygay: cell membrane, mitochondria ebong nucleus.",
+  "para": 64,
+  "para_end": true,
+  "start": 643.41,
+  "end": 647.527,
+  "segs": 3
+ },
+ {
+  "text": "Hallmark gula holo: increasing swelling, lysosome swelling ebong rupture, mitochondrial swelling, membrane damage, nuclear change.",
+  "para": 65,
+  "para_end": true,
+  "start": 648.108,
+  "end": 656.709,
+  "segs": 5
+ },
+ {
+  "text": "Ekta subtle difference mone rakhte hobe.",
+  "para": 66,
+  "para_end": false,
+  "start": 657.459,
+  "end": 659.892,
+  "segs": 2
+ },
+ {
+  "text": "Cellular swelling reversible injury r hallmark.",
+  "para": 66,
+  "para_end": false,
+  "start": 660.438,
+  "end": 662.674,
+  "segs": 1
+ },
+ {
+  "text": "Increasing swelling irreversible injury r hallmark.",
+  "para": 66,
+  "para_end": true,
+  "start": 662.899,
+  "end": 665.655,
+  "segs": 1
+ },
+ {
+  "text": "Ei stage e A T P production bondho hoye jay, membrane integrity noshto hoy, lysosomal enzyme beriye ashe.",
+  "para": 67,
+  "para_end": false,
+  "start": 666.426,
+  "end": 672.045,
+  "segs": 4
+ },
+ {
+  "text": "Cell death nishchit hoy.",
+  "para": 67,
+  "para_end": true,
+  "start": 672.582,
+  "end": 674.154,
+  "segs": 1
+ },
+ {
+  "text": "Point of No Return.",
+  "para": 68,
+  "para_end": true,
+  "start": 674.71,
+  "end": 676.462,
+  "segs": 1
+ },
+ {
+  "text": "Reversible theke irreversible howar muhurto ke bole point of no return.",
+  "para": 69,
+  "para_end": false,
+  "start": 676.928,
+  "end": 679.927,
+  "segs": 2
+ },
+ {
+  "text": "Exact moment ta ekhono puropuri jana jay nai.",
+  "para": 69,
+  "para_end": true,
+  "start": 680.587,
+  "end": 684.62,
+  "segs": 1
+ },
+ {
+  "text": "Kintu dui ta jinish dekhle bujha jay cell ar recover korbe na.",
+  "para": 70,
+  "para_end": true,
+  "start": 685.027,
+  "end": 690.588,
+  "segs": 1
+ },
+ {
+  "text": "Ek, mitochondrial function restore hoy na.",
+  "para": 71,
+  "para_end": false,
+  "start": 691.119,
+  "end": 693.911,
+  "segs": 2
+ },
+ {
+  "text": "Cause remove korleo A T P production fire ashe na.",
+  "para": 71,
+  "para_end": true,
+  "start": 694.468,
+  "end": 697.032,
+  "segs": 1
+ },
+ {
+  "text": "Dui, membrane function noshto hoye jay.",
+  "para": 72,
+  "para_end": false,
+  "start": 697.862,
+  "end": 700.348,
+  "segs": 2
+ },
+ {
+  "text": "Bishesh kore lysosomal membrane rupture hole enzyme beriye cell ke digest kore fele.",
+  "para": 72,
+  "para_end": true,
+  "start": 701.045,
+  "end": 705.472,
+  "segs": 1
+ },
+ {
+  "text": "Ei dui ta holei necrosis er dike cell chole jay.",
+  "para": 73,
+  "para_end": true,
+  "start": 706.513,
+  "end": 708.716,
+  "segs": 1
+ },
+ {
+  "text": "Reversible ebong irreversible injury alada disease na, ekta continuous process er dui stage.",
+  "para": 74,
+  "para_end": false,
+  "start": 709.444,
+  "end": 715.4,
+  "segs": 3
+ },
+ {
+  "text": "Prothome swelling, tarpor increasing swelling, tarpor membrane damage, shesh e cell death.",
+  "para": 74,
+  "para_end": false,
+  "start": 716.047,
+  "end": 721.846,
+  "segs": 4
+ },
+ {
+  "text": "Injury r duration ebong severity joto beshi, irreversible howar chance toto beshi.",
+  "para": 74,
+  "para_end": false,
+  "start": 722.448,
+  "end": 727.494,
+  "segs": 2
+ },
+ {
+  "text": "Somoy moto cause remove korle reversible stage theke recovery sombhob.",
+  "para": 74,
+  "para_end": false,
+  "start": 728.149,
+  "end": 731.751,
+  "segs": 1
+ },
+ {
+  "text": "Deri hole mitochondrial damage ebong membrane damage permanent hoye jay.",
+  "para": 74,
+  "para_end": false,
+  "start": 732.526,
+  "end": 736.348,
+  "segs": 1
+ },
+ {
+  "text": "Clinical practice e early treatment er importance ekhan thekei ashe.",
+  "para": 74,
+  "para_end": true,
+  "start": 737.262,
+  "end": 740.189,
+  "segs": 1
+ },
+ {
+  "text": "Targets of Injurious Stimuli.",
+  "para": 75,
+  "para_end": true,
+  "start": 741.09,
+  "end": 743.023,
+  "segs": 2
+ },
+ {
+  "text": "Injurious stimulus mainly char ta target e damage kore: mitochondria, cell membrane, protein synthesis machinery ebong D N A.",
+  "para": 76,
+  "para_end": true,
+  "start": 743.805,
+  "end": 752.705,
+  "segs": 5
+ },
+ {
+  "text": "Mitochondria damage hole A T P kome, R O S bare, necrosis hoy.",
+  "para": 77,
+  "para_end": true,
+  "start": 753.369,
+  "end": 757.137,
+  "segs": 2
+ },
+ {
+  "text": "Cell membrane damage hole cellular content beriye jay, lysosomal enzyme leak kore, necrosis hoy.",
+  "para": 78,
+  "para_end": true,
+  "start": 757.76,
+  "end": 764.586,
+  "segs": 3
+ },
+ {
+  "text": "D N A damage hole cell apoptosis diye morte pare, karon damaged D N A niye cell division hole mutation chhoriye porbe.",
+  "para": 79,
+  "para_end": true,
+  "start": 765.195,
+  "end": 772.727,
+  "segs": 3
+ },
+ {
+  "text": "Protein synthesis machinery damage hole essential protein toiri bondho hoy, cell function noshto hoy.",
+  "para": 80,
+  "para_end": true,
+  "start": 773.442,
+  "end": 779.321,
+  "segs": 2
+ },
+ {
+  "text": "Mechanisms of Cell Injury.",
+  "para": 81,
+  "para_end": true,
+  "start": 780.713,
+  "end": 781.937,
+  "segs": 1
+ },
+ {
+  "text": "Ekhon mechanism.",
+  "para": 82,
+  "para_end": false,
+  "start": 782.604,
+  "end": 783.787,
+  "segs": 2
+ },
+ {
+  "text": "Principal mechanism tin ta: mitochondrial damage, membrane damage, D N A damage.",
+  "para": 82,
+  "para_end": false,
+  "start": 784.34,
+  "end": 789.849,
+  "segs": 4
+ },
+ {
+  "text": "Echhara oxidative stress, calcium influx ebong E R stress.",
+  "para": 82,
+  "para_end": true,
+  "start": 790.493,
+  "end": 794.255,
+  "segs": 1
+ },
+ {
+  "text": "Prothome mitochondrial damage.",
+  "para": 83,
+  "para_end": false,
+  "start": 794.799,
+  "end": 796.297,
+  "segs": 1
+ },
+ {
+  "text": "Hote pare calcium overload, R O S, oxygen deprivation ba mitochondrial gene mutation diye.",
+  "para": 83,
+  "para_end": true,
+  "start": 796.72,
+  "end": 802.6,
+  "segs": 1
+ },
+ {
+  "text": "Mitochondria damage hole A T P depletion hoy.",
+  "para": 84,
+  "para_end": false,
+  "start": 803.117,
+  "end": 805.643,
+  "segs": 2
+ },
+ {
+  "text": "A T P komle sodium-potassium pump bondho hoy.",
+  "para": 84,
+  "para_end": false,
+  "start": 806.291,
+  "end": 808.644,
+  "segs": 1
+ },
+ {
+  "text": "Sodium, calcium ebong water cell e dhuke, potassium beriye jay.",
+  "para": 84,
+  "para_end": false,
+  "start": 809.115,
+  "end": 812.811,
+  "segs": 2
+ },
+ {
+  "text": "Cell swelling hoy, microvilli hariye jay, membrane blebbing hoy.",
+  "para": 84,
+  "para_end": true,
+  "start": 813.272,
+  "end": 817.165,
+  "segs": 3
+ },
+ {
+  "text": "A T P komle anaerobic glycolysis bare.",
+  "para": 85,
+  "para_end": false,
+  "start": 817.72,
+  "end": 820.209,
+  "segs": 1
+ },
+ {
+  "text": "Lactic acid jome, intracellular p H kome, chromatin clumping hoy.",
+  "para": 85,
+  "para_end": true,
+  "start": 820.828,
+  "end": 824.748,
+  "segs": 3
+ },
+ {
+  "text": "Ribosome rough E R theke detach hoye jay.",
+  "para": 86,
+  "para_end": false,
+  "start": 825.499,
+  "end": 827.607,
+  "segs": 1
+ },
+ {
+  "text": "Protein synthesis kome, lipid accumulation hoy.",
+  "para": 86,
+  "para_end": true,
+  "start": 828.213,
+  "end": 830.636,
+  "segs": 2
+ },
+ {
+  "text": "Shesh e mitochondrial ebong lysosomal membrane rupture hoye necrosis hoy.",
+  "para": 87,
+  "para_end": true,
+  "start": 831.106,
+  "end": 834.773,
+  "segs": 1
+ },
+ {
+  "text": "Damaged mitochondria theke R O S toiri hoy.",
+  "para": 88,
+  "para_end": false,
+  "start": 835.382,
+  "end": 837.99,
+  "segs": 1
+ },
+ {
+  "text": "Abar mitochondrial permeability transition pore khule gele pro-apoptotic protein beriye apoptosis shuru hoy.",
+  "para": 88,
+  "para_end": true,
+  "start": 838.638,
+  "end": 844.221,
+  "segs": 1
+ },
+ {
+  "text": "Ditiyo mechanism, membrane damage.",
+  "para": 89,
+  "para_end": false,
+  "start": 845.262,
+  "end": 847.016,
+  "segs": 2
+ },
+ {
+  "text": "Apoptosis chara pray shob injury tei membrane damage hoy.",
+  "para": 89,
+  "para_end": true,
+  "start": 847.737,
+  "end": 850.364,
+  "segs": 1
+ },
+ {
+  "text": "Mitochondrial membrane damage hole A T P kome, apoptotic protein ber hoy.",
+  "para": 90,
+  "para_end": false,
+  "start": 851.081,
+  "end": 854.667,
+  "segs": 2
+ },
+ {
+  "text": "Plasma membrane damage hole water ebong ion dhuke, cellular content beriye jay.",
+  "para": 90,
+  "para_end": false,
+  "start": 854.887,
+  "end": 859.305,
+  "segs": 1
+ },
+ {
+  "text": "A T P synthesis er jonno dorkari metabolite o beriye jay, tai A T P aro kome.",
+  "para": 90,
+  "para_end": false,
+  "start": 859.742,
+  "end": 863.504,
+  "segs": 2
+ },
+ {
+  "text": "Eta ekta vicious cycle.",
+  "para": 90,
+  "para_end": true,
+  "start": 863.997,
+  "end": 865.217,
+  "segs": 1
+ },
+ {
+  "text": "Lysosomal membrane damage hole RNase, DNase, protease, phosphatase, glucosidase beriye ashe.",
+  "para": 91,
+  "para_end": false,
+  "start": 865.728,
+  "end": 871.807,
+  "segs": 1
+ },
+ {
+  "text": "Era R N A, D N A, protein, phosphoprotein ebong glycogen digest kore.",
+  "para": 91,
+  "para_end": false,
+  "start": 872.324,
+  "end": 876.549,
+  "segs": 1
+ },
+ {
+  "text": "Fol e necrosis hoy.",
+  "para": 91,
+  "para_end": true,
+  "start": 876.985,
+  "end": 878.039,
+  "segs": 1
+ },
+ {
+  "text": "Tritiyo, D N A damage.",
+  "para": 92,
+  "para_end": false,
+  "start": 879.117,
+  "end": 880.272,
+  "segs": 1
+ },
+ {
+  "text": "Halka damage hole cell repair kore.",
+  "para": 92,
+  "para_end": false,
+  "start": 880.777,
+  "end": 882.639,
+  "segs": 1
+ },
+ {
+  "text": "Severe damage hole, radiation, chemotherapeutic drug, R O S ba aging er karone hole, p fifty three gene apoptosis activate kore.",
+  "para": 92,
+  "para_end": true,
+  "start": 882.859,
+  "end": 890.102,
+  "segs": 3
+ },
+ {
+  "text": "Choturtho, oxidative stress.",
+  "para": 93,
+  "para_end": false,
+  "start": 891.136,
+  "end": 892.637,
+  "segs": 1
+ },
+ {
+  "text": "Free radical, bishesh kore R O S, chemical injury, radiation injury, reperfusion injury, aging ebong phagocyte diye microbial killing e important.",
+  "para": 93,
+  "para_end": true,
+  "start": 893.271,
+  "end": 901.542,
+  "segs": 3
+ },
+ {
+  "text": "Pancham, calcium influx.",
+  "para": 94,
+  "para_end": false,
+  "start": 902.209,
+  "end": 903.865,
+  "segs": 2
+ },
+ {
+  "text": "Mitochondria te calcium jomle permeability transition pore khule jay, A T P production bondho hoy.",
+  "para": 94,
+  "para_end": false,
+  "start": 904.505,
+  "end": 909.708,
+  "segs": 2
+ },
+ {
+  "text": "Cytosol e calcium barle char ta enzyme activate hoy.",
+  "para": 94,
+  "para_end": false,
+  "start": 910.347,
+  "end": 913.722,
+  "segs": 1
+ },
+ {
+  "text": "Phospholipase membrane damage kore.",
+  "para": 94,
+  "para_end": false,
+  "start": 914.214,
+  "end": 916.178,
+  "segs": 2
+ },
+ {
+  "text": "Protease protein bhenge dey.",
+  "para": 94,
+  "para_end": false,
+  "start": 916.46,
+  "end": 918.293,
+  "segs": 2
+ },
+ {
+  "text": "Endonuclease D N A bhenge dey.",
+  "para": 94,
+  "para_end": false,
+  "start": 918.892,
+  "end": 920.844,
+  "segs": 2
+ },
+ {
+  "text": "ATPase A T P khoroch kore fele.",
+  "para": 94,
+  "para_end": true,
+  "start": 921.402,
+  "end": 923.496,
+  "segs": 2
+ },
+ {
+  "text": "Shostho, E R stress.",
+  "para": 95,
+  "para_end": false,
+  "start": 924.189,
+  "end": 925.871,
+  "segs": 2
+ },
+ {
+  "text": "E R e misfolded protein jomle cell prothome unfolded protein response diye adjust kore.",
+  "para": 95,
+  "para_end": false,
+  "start": 926.328,
+  "end": 931.056,
+  "segs": 1
+ },
+ {
+  "text": "Misfolded protein beshi jomle apoptosis hoy.",
+  "para": 95,
+  "para_end": false,
+  "start": 931.436,
+  "end": 933.801,
+  "segs": 1
+ },
+ {
+  "text": "Example: cystic fibrosis, familial hypercholesterolemia, Tay-Sachs disease, alpha-1 antitrypsin deficiency, Creutzfeldt-Jacob disease, Alzheimer disease.",
+  "para": 95,
+  "para_end": true,
+  "start": 934.247,
+  "end": 941.35,
+  "segs": 5
+ },
+ {
+  "text": "Mechanism gula alada alada mone holeo asole era interconnected.",
+  "para": 96,
+  "para_end": false,
+  "start": 941.844,
+  "end": 945.035,
+  "segs": 3
+ },
+ {
+  "text": "Mitochondrial damage hole A T P kome, A T P komle calcium influx hoy, calcium barle membrane damage hoy, membrane damage hole aro A T P kome.",
+  "para": 96,
+  "para_end": false,
+  "start": 945.322,
+  "end": 951.045,
+  "segs": 2
+ },
+ {
+  "text": "R O S mitochondrial damage o kore, membrane damage o kore, D N A damage o kore.",
+  "para": 96,
+  "para_end": false,
+  "start": 951.418,
+  "end": 957.118,
+  "segs": 2
+ },
+ {
+  "text": "D N A damage hole apoptosis hoy.",
+  "para": 96,
+  "para_end": false,
+  "start": 957.374,
+  "end": 961.614,
+  "segs": 1
+ },
+ {
+  "text": "E R stress holeo apoptosis hoy.",
+  "para": 96,
+  "para_end": false,
+  "start": 962.031,
+  "end": 963.617,
+  "segs": 1
+ },
+ {
+  "text": "Tai ekta mechanism shuru hole onno mechanism gulao activate hoye jay.",
+  "para": 96,
+  "para_end": false,
+  "start": 963.985,
+  "end": 969.48,
+  "segs": 1
+ },
+ {
+  "text": "Ei interconnection tai cell injury ke progressive kore tole.",
+  "para": 96,
+  "para_end": true,
+  "start": 969.917,
+  "end": 972.411,
+  "segs": 1
+ },
+ {
+  "text": "A T P Depletion.",
+  "para": 97,
+  "para_end": true,
+  "start": 973.428,
+  "end": 974.212,
+  "segs": 1
+ },
+ {
+  "text": "A T P toiri hoy dui bhabe.",
+  "para": 98,
+  "para_end": false,
+  "start": 974.764,
+  "end": 976.712,
+  "segs": 2
+ },
+ {
+  "text": "Oxidative phosphorylation holo main pathway, bishesh kore brain ebong liver er moto non-dividing cell e.",
+  "para": 98,
+  "para_end": false,
+  "start": 977.136,
+  "end": 982.256,
+  "segs": 2
+ },
+ {
+  "text": "Glycolysis oxygen charai kichu A T P toiri korte pare.",
+  "para": 98,
+  "para_end": true,
+  "start": 982.779,
+  "end": 985.752,
+  "segs": 1
+ },
+ {
+  "text": "A T P depletion er karon tin ta: mitochondrial damage, oxygen ebong nutrient deprivation, ebong toxin, jemon cyanide.",
+  "para": 99,
+  "para_end": true,
+  "start": 986.619,
+  "end": 993.939,
+  "segs": 4
+ },
+ {
+  "text": "A T P normal er panch theke dosh percent e neme gele cell er shob energy-dependent kaj bondho hoye jay: sodium-potassium pump, protein synthesis, lipid synthesis, membrane repair.",
+  "para": 100,
+  "para_end": true,
+  "start": 994.561,
+  "end": 1005.599,
+  "segs": 5
+ },
+ {
+  "text": "Heart ebong brain er cell A T P er upor beshi dependent bole ischaemia te egula shobcheye druto noshto hoy.",
+  "para": 101,
+  "para_end": true,
+  "start": 1006.193,
+  "end": 1011.377,
+  "segs": 1
+ },
+ {
+  "text": "Biochemical Mechanisms of Membrane Damage.",
+  "para": 102,
+  "para_end": true,
+  "start": 1012.39,
+  "end": 1015.107,
+  "segs": 2
+ },
+ {
+  "text": "Membrane damage er biochemical mechanism char ta.",
+  "para": 103,
+  "para_end": true,
+  "start": 1016.094,
+  "end": 1018.339,
+  "segs": 1
+ },
+ {
+  "text": "Ek, R O S membrane lipid e lipid peroxidation kore, protein damage kore, D N A lesion kore.",
+  "para": 104,
+  "para_end": true,
+  "start": 1018.94,
+  "end": 1024.714,
+  "segs": 4
+ },
+ {
+  "text": "Dui, phospholipid synthesis kome jay.",
+  "para": 105,
+  "para_end": false,
+  "start": 1025.549,
+  "end": 1027.567,
+  "segs": 2
+ },
+ {
+  "text": "Membrane repair er jonno notun phospholipid dorkar.",
+  "para": 105,
+  "para_end": false,
+  "start": 1028.107,
+  "end": 1032.379,
+  "segs": 3
+ },
+ {
+  "text": "Mitochondrial damage ba hypoxia te synthesis bondho hole membrane durbol hoy.",
+  "para": 105,
+  "para_end": true,
+  "start": 1033.122,
+  "end": 1037.895,
+  "segs": 1
+ },
+ {
+  "text": "Tin, phospholipid breakdown bare.",
+  "para": 106,
+  "para_end": false,
+  "start": 1038.811,
+  "end": 1040.992,
+  "segs": 2
+ },
+ {
+  "text": "Calcium bere phospholipase activate hoy, membrane phospholipid bhenge jay.",
+  "para": 106,
+  "para_end": false,
+  "start": 1041.804,
+  "end": 1045.848,
+  "segs": 2
+ },
+ {
+  "text": "Breakdown product gula detergent er moto kaj kore membrane aro damage kore.",
+  "para": 106,
+  "para_end": true,
+  "start": 1046.222,
+  "end": 1050.22,
+  "segs": 1
+ },
+ {
+  "text": "Char, cytoskeletal damage.",
+  "para": 107,
+  "para_end": false,
+  "start": 1051.03,
+  "end": 1052.97,
+  "segs": 1
+ },
+ {
+  "text": "Calcium bere protease activate hoye cytoskeleton bhenge dey.",
+  "para": 107,
+  "para_end": false,
+  "start": 1053.472,
+  "end": 1056.453,
+  "segs": 1
+ },
+ {
+  "text": "Swollen cell e, bishesh kore myocardial cell e, membrane cytoskeleton theke detach hoye rupture hote pare.",
+  "para": 107,
+  "para_end": true,
+  "start": 1057.055,
+  "end": 1062.656,
+  "segs": 1
+ },
+ {
+  "text": "Mane ekdike membrane repair bondho, onnodike breakdown beshi.",
+  "para": 108,
+  "para_end": false,
+  "start": 1063.489,
+  "end": 1067.16,
+  "segs": 3
+ },
+ {
+  "text": "Shesh e membrane integrity hariye jay.",
+  "para": 108,
+  "para_end": true,
+  "start": 1067.876,
+  "end": 1069.643,
+  "segs": 1
+ },
+ {
+  "text": "Membrane damage er char ta mechanism ekshathe kaj kore.",
+  "para": 109,
+  "para_end": false,
+  "start": 1070.718,
+  "end": 1073.069,
+  "segs": 1
+ },
+ {
+  "text": "R O S lipid peroxidation kore, phospholipid synthesis kome bole repair hoy na, phospholipid breakdown bare bole membrane durbol hoy, cytoskeleton damage hole membrane support hariye fele.",
+  "para": 109,
+  "para_end": false,
+  "start": 1073.855,
+  "end": 1081.945,
+  "segs": 3
+ },
+ {
+  "text": "Fol e membrane e defect toiri hoy.",
+  "para": 109,
+  "para_end": false,
+  "start": 1082.454,
+  "end": 1084.85,
+  "segs": 1
+ },
+ {
+  "text": "Defect diye calcium dhuke, cellular content beriye jay.",
+  "para": 109,
+  "para_end": false,
+  "start": 1085.551,
+  "end": 1088.859,
+  "segs": 1
+ },
+ {
+  "text": "Membrane integrity hariye gele cell ar internal environment maintain korte pare na.",
+  "para": 109,
+  "para_end": false,
+  "start": 1089.168,
+  "end": 1094.808,
+  "segs": 2
+ },
+ {
+  "text": "Etai irreversible injury r ekta main karon.",
+  "para": 109,
+  "para_end": true,
+  "start": 1095.449,
+  "end": 1097.549,
+  "segs": 1
+ },
+ {
+  "text": "Role of Calcium.",
+  "para": 110,
+  "para_end": true,
+  "start": 1098.518,
+  "end": 1099.318,
+  "segs": 1
+ },
+ {
+  "text": "Calcium ashe mitochondria, smooth E R ebong extracellular fluid theke.",
+  "para": 111,
+  "para_end": true,
+  "start": 1099.57,
+  "end": 1103.798,
+  "segs": 2
+ },
+ {
+  "text": "Normal obosthay cytosolic calcium khub kom thake.",
+  "para": 112,
+  "para_end": false,
+  "start": 1104.621,
+  "end": 1106.878,
+  "segs": 1
+ },
+ {
+  "text": "Injury hole calcium cell e dhuke jay.",
+  "para": 112,
+  "para_end": true,
+  "start": 1107.606,
+  "end": 1109.085,
+  "segs": 1
+ },
+ {
+  "text": "Mitochondria te calcium overload hole permeability transition pore khule jay, A T P production bondho hoy.",
+  "para": 113,
+  "para_end": true,
+  "start": 1109.59,
+  "end": 1115.468,
+  "segs": 2
+ },
+ {
+  "text": "Cytosol e calcium barle enzyme activate hoy: phospholipase membrane damage kore, protease protein damage kore, endonuclease D N A damage kore, ATPase A T P depletion kore.",
+  "para": 114,
+  "para_end": true,
+  "start": 1116.202,
+  "end": 1127.417,
+  "segs": 5
+ },
+ {
+  "text": "Mane calcium ekshathe membrane, nucleus ebong A T P, tin tai noshto kore.",
+  "para": 115,
+  "para_end": false,
+  "start": 1128.247,
+  "end": 1132.539,
+  "segs": 1
+ },
+ {
+  "text": "Tai calcium influx ke central mechanism bola jay.",
+  "para": 115,
+  "para_end": true,
+  "start": 1133.305,
+  "end": 1135.604,
+  "segs": 1
+ },
+ {
+  "text": "Calcium er role diye bujha jay ekta ion kivabe multiple damage kore.",
+  "para": 116,
+  "para_end": false,
+  "start": 1136.48,
+  "end": 1140.09,
+  "segs": 1
+ },
+ {
+  "text": "Calcium phospholipase diye membrane, protease diye protein ebong cytoskeleton, endonuclease diye D N A, ATPase diye A T P, shob noshto kore.",
+  "para": 116,
+  "para_end": false,
+  "start": 1140.861,
+  "end": 1149.336,
+  "segs": 1
+ },
+ {
+  "text": "Mitochondria te calcium overload hole A T P production bondho hoy.",
+  "para": 116,
+  "para_end": false,
+  "start": 1150.099,
+  "end": 1153.123,
+  "segs": 1
+ },
+ {
+  "text": "Tai calcium influx bondho korte parle cell injury komano jeto, kintu membrane damage hoye gele calcium dhoka bondho kora kothin hoye jay.",
+  "para": 116,
+  "para_end": true,
+  "start": 1153.629,
+  "end": 1160.834,
+  "segs": 2
+ },
+ {
+  "text": "Ischaemic and Hypoxic Injury.",
+  "para": 117,
+  "para_end": true,
+  "start": 1161.7,
+  "end": 1163.492,
+  "segs": 1
+ },
+ {
+  "text": "Ekhon ischaemic injury r sequence ta por por sajate hobe.",
+  "para": 118,
+  "para_end": true,
+  "start": 1164.32,
+  "end": 1167.059,
+  "segs": 1
+ },
+ {
+  "text": "Prothome oxygen supply bondho hoy, oxidative phosphorylation kome, A T P depletion hoy.",
+  "para": 119,
+  "para_end": true,
+  "start": 1167.982,
+  "end": 1173.278,
+  "segs": 2
+ },
+ {
+  "text": "A T P komle sodium-potassium pump bondho hoy.",
+  "para": 120,
+  "para_end": false,
+  "start": 1173.752,
+  "end": 1176.436,
+  "segs": 1
+ },
+ {
+  "text": "Sodium ebong water dhuke cellular swelling hoy, microvilli hariye jay, blebbing hoy, E R swelling hoy, myelin figure dekha jay.",
+  "para": 120,
+  "para_end": true,
+  "start": 1177.059,
+  "end": 1184.926,
+  "segs": 4
+ },
+ {
+  "text": "Anaerobic glycolysis bere lactic acid jome, p H kome, chromatin clumping hoy, glycogen depletion hoy.",
+  "para": 121,
+  "para_end": true,
+  "start": 1185.722,
+  "end": 1191.936,
+  "segs": 2
+ },
+ {
+  "text": "Ribosome detach hoye protein synthesis kome, lipid accumulation hoy.",
+  "para": 122,
+  "para_end": true,
+  "start": 1192.704,
+  "end": 1196.277,
+  "segs": 1
+ },
+ {
+  "text": "Egula reversible stage.",
+  "para": 123,
+  "para_end": false,
+  "start": 1197.036,
+  "end": 1198.266,
+  "segs": 1
+ },
+ {
+  "text": "Blood flow restore hole cell recover korte pare.",
+  "para": 123,
+  "para_end": true,
+  "start": 1198.627,
+  "end": 1200.775,
+  "segs": 1
+ },
+ {
+  "text": "Blood flow restore na hole membrane damage hoy.",
+  "para": 124,
+  "para_end": false,
+  "start": 1201.478,
+  "end": 1203.866,
+  "segs": 1
+ },
+ {
+  "text": "Phospholipid loss hoy, free radical toiri hoy, lipid breakdown hoy.",
+  "para": 124,
+  "para_end": false,
+  "start": 1204.408,
+  "end": 1208.438,
+  "segs": 2
+ },
+ {
+  "text": "Intracellular enzyme, C K ebong L D H, blood e beriye ashe.",
+  "para": 124,
+  "para_end": false,
+  "start": 1209.048,
+  "end": 1212.592,
+  "segs": 1
+ },
+ {
+  "text": "Calcium influx hoy.",
+  "para": 124,
+  "para_end": false,
+  "start": 1213.189,
+  "end": 1214.237,
+  "segs": 1
+ },
+ {
+  "text": "Lysosomal enzyme beriye protein digestion ebong nuclear damage kore.",
+  "para": 124,
+  "para_end": true,
+  "start": 1214.604,
+  "end": 1218.419,
+  "segs": 1
+ },
+ {
+  "text": "Eta irreversible stage, mane cell death.",
+  "para": 125,
+  "para_end": false,
+  "start": 1219.125,
+  "end": 1221.143,
+  "segs": 1
+ },
+ {
+  "text": "Ei sequence tai myocardial infarction er cellular basis.",
+  "para": 125,
+  "para_end": true,
+  "start": 1221.461,
+  "end": 1224.484,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemic injury te time khub important.",
+  "para": 126,
+  "para_end": false,
+  "start": 1225.247,
+  "end": 1227.279,
+  "segs": 1
+ },
+ {
+  "text": "Myocardial cell ischaemia te prothome reversible thake, kintu somoy barle irreversible hoye jay.",
+  "para": 126,
+  "para_end": false,
+  "start": 1227.764,
+  "end": 1230.617,
+  "segs": 1
+ },
+ {
+  "text": "Tai myocardial infarction e early reperfusion diye cell bachano jay.",
+  "para": 126,
+  "para_end": false,
+  "start": 1230.98,
+  "end": 1232.778,
+  "segs": 1
+ },
+ {
+  "text": "Enzyme leakage, jemon C K ebong L D H blood e asha, membrane damage er proman.",
+  "para": 126,
+  "para_end": false,
+  "start": 1233.084,
+  "end": 1236.762,
+  "segs": 1
+ },
+ {
+  "text": "Clinical diagnosis e ei enzyme gula diyei tissue damage bujha jay.",
+  "para": 126,
+  "para_end": false,
+  "start": 1237.469,
+  "end": 1241.942,
+  "segs": 1
+ },
+ {
+  "text": "Mane cellular level er change i clinical test e dhora pore.",
+  "para": 126,
+  "para_end": true,
+  "start": 1242.499,
+  "end": 1248.602,
+  "segs": 1
+ },
+ {
+  "text": "Features of Reversible and Irreversible Injury.",
+  "para": 127,
+  "para_end": true,
+  "start": 1249.324,
+  "end": 1251.531,
+  "segs": 1
+ },
+ {
+  "text": "Reversible injury te grossly cell swelling, organ pallor, increased weight, fatty change ebong hydropic change dekha jay.",
+  "para": 128,
+  "para_end": true,
+  "start": 1252.287,
+  "end": 1258.733,
+  "segs": 3
+ },
+ {
+  "text": "Ultrastructure e membrane blebbing, microvilli loss, mitochondrial swelling, myelin figure, E R swelling ebong nuclear change dekha jay.",
+  "para": 129,
+  "para_end": true,
+  "start": 1259.434,
+  "end": 1267.393,
+  "segs": 2
+ },
+ {
+  "text": "Irreversible injury te cytoplasm beshi eosinophilic hoy, moth-eaten appearance hoy.",
+  "para": 130,
+  "para_end": false,
+  "start": 1268.187,
+  "end": 1272.682,
+  "segs": 1
+ },
+ {
+  "text": "Phospholipid loss, lipid breakdown, protein digestion, membrane damage, mitochondrial swelling, E R dissolution ebong lysosomal rupture hoye autolysis hoy.",
+  "para": 130,
+  "para_end": true,
+  "start": 1273.418,
+  "end": 1282.924,
+  "segs": 1
+ },
+ {
+  "text": "Nuclear change tin ta: pyknosis mane nucleus chhoto hoye jawa, karyorrhexis mane nucleus bhenge tukro howa, karyolysis mane nucleus dissolve hoye hariye jawa.",
+  "para": 131,
+  "para_end": true,
+  "start": 1284.096,
+  "end": 1295.698,
+  "segs": 5
+ },
+ {
+  "text": "Microscope e ei change gula dekhlei bujha jay cell death hoyeche.",
+  "para": 132,
+  "para_end": true,
+  "start": 1296.699,
+  "end": 1299.798,
+  "segs": 1
+ },
+ {
+  "text": "Reperfusion Injury.",
+  "para": 133,
+  "para_end": true,
+  "start": 1300.755,
+  "end": 1301.781,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemic tissue e blood flow restore korle kichu cell aro damage hote pare.",
+  "para": 134,
+  "para_end": false,
+  "start": 1302.639,
+  "end": 1306.685,
+  "segs": 1
+ },
+ {
+  "text": "Etake bole ischaemia-reperfusion injury.",
+  "para": 134,
+  "para_end": true,
+  "start": 1306.988,
+  "end": 1309.36,
+  "segs": 1
+ },
+ {
+  "text": "Karon char ta.",
+  "para": 135,
+  "para_end": true,
+  "start": 1310.241,
+  "end": 1311.1,
+  "segs": 1
+ },
+ {
+  "text": "Ek, oxidative stress.",
+  "para": 136,
+  "para_end": false,
+  "start": 1311.464,
+  "end": 1312.905,
+  "segs": 1
+ },
+ {
+  "text": "Oxygen hothat fire ashle damaged mitochondria theke beshi R O S toiri hoy.",
+  "para": 136,
+  "para_end": true,
+  "start": 1313.539,
+  "end": 1318.166,
+  "segs": 1
+ },
+ {
+  "text": "Dui, calcium overload.",
+  "para": 137,
+  "para_end": false,
+  "start": 1319.033,
+  "end": 1320.477,
+  "segs": 1
+ },
+ {
+  "text": "Blood er sathe calcium dhuke mitochondrial damage kore, free radical baray.",
+  "para": 137,
+  "para_end": true,
+  "start": 1321.287,
+  "end": 1325.175,
+  "segs": 1
+ },
+ {
+  "text": "Tin, inflammation.",
+  "para": 138,
+  "para_end": false,
+  "start": 1325.992,
+  "end": 1327.101,
+  "segs": 1
+ },
+ {
+  "text": "Neutrophil eshe tissue damage kore.",
+  "para": 138,
+  "para_end": true,
+  "start": 1327.781,
+  "end": 1329.377,
+  "segs": 1
+ },
+ {
+  "text": "Char, complement activation.",
+  "para": 139,
+  "para_end": false,
+  "start": 1330.169,
+  "end": 1331.923,
+  "segs": 2
+ },
+ {
+  "text": "Ischaemic tissue te joma I g M er sathe complement bind kore activate hoy.",
+  "para": 139,
+  "para_end": true,
+  "start": 1332.726,
+  "end": 1337.17,
+  "segs": 1
+ },
+ {
+  "text": "Tai myocardial infarction ba cerebral stroke e blood flow restore korar poreo tissue damage barte pare.",
+  "para": 140,
+  "para_end": true,
+  "start": 1338.001,
+  "end": 1343.362,
+  "segs": 1
+ },
+ {
+  "text": "Reperfusion injury bujhle treatment er ekta important dik porishkar hobe.",
+  "para": 141,
+  "para_end": false,
+  "start": 1344.317,
+  "end": 1347.907,
+  "segs": 1
+ },
+ {
+  "text": "Blood flow restore kora dorkari, kintu reperfusion er somoy R O S, calcium overload, inflammation ebong complement activation diye additional damage hote pare.",
+  "para": 141,
+  "para_end": false,
+  "start": 1348.755,
+  "end": 1357.301,
+  "segs": 1
+ },
+ {
+  "text": "Tai reperfusion er benefit er pashapashi ei damage komanor chesta o kora hoy.",
+  "para": 141,
+  "para_end": false,
+  "start": 1358.103,
+  "end": 1361.64,
+  "segs": 1
+ },
+ {
+  "text": "Ischaemia joto beshi somoy thakbe, reperfusion injury toto beshi hobe, karon damaged mitochondria theke toto beshi R O S toiri hobe.",
+  "para": 141,
+  "para_end": true,
+  "start": 1362.487,
+  "end": 1369.291,
+  "segs": 2
+ },
+ {
+  "text": "Free Radicals.",
+  "para": 142,
+  "para_end": true,
+  "start": 1370.098,
+  "end": 1370.886,
+  "segs": 1
+ },
+ {
+  "text": "Shesh topic, free radicals.",
+  "para": 143,
+  "para_end": true,
+  "start": 1371.796,
+  "end": 1373.287,
+  "segs": 1
+ },
+ {
+  "text": "Definition: Free radicals are chemical species that have a single unpaired electron in an outer orbit.",
+  "para": 144,
+  "para_end": true,
+  "start": 1374.121,
+  "end": 1379.623,
+  "segs": 1
+ },
+ {
+  "text": "Unpaired electron thakar karone free radical onno molecule theke electron niye stable hote chay.",
+  "para": 145,
+  "para_end": false,
+  "start": 1380.383,
+  "end": 1385.014,
+  "segs": 1
+ },
+ {
+  "text": "Ei process ei onno molecule damage hoy.",
+  "para": 145,
+  "para_end": false,
+  "start": 1385.722,
+  "end": 1387.639,
+  "segs": 1
+ },
+ {
+  "text": "Tai free radical highly reactive.",
+  "para": 145,
+  "para_end": true,
+  "start": 1388.095,
+  "end": 1389.905,
+  "segs": 1
+ },
+ {
+  "text": "Type tin rokom.",
+  "para": 146,
+  "para_end": false,
+  "start": 1390.782,
+  "end": 1391.604,
+  "segs": 1
+ },
+ {
+  "text": "Oxygen-derived: superoxide, hydrogen peroxide, hydroxyl radical.",
+  "para": 146,
+  "para_end": false,
+  "start": 1392.348,
+  "end": 1396.968,
+  "segs": 2
+ },
+ {
+  "text": "Carbon-derived: C C l three radical.",
+  "para": 146,
+  "para_end": false,
+  "start": 1397.823,
+  "end": 1400.222,
+  "segs": 2
+ },
+ {
+  "text": "Nitrogen-derived: nitric oxide, peroxynitrite, nitrogen dioxide, nitrate.",
+  "para": 146,
+  "para_end": true,
+  "start": 1401.081,
+  "end": 1406.544,
+  "segs": 5
+ },
+ {
+  "text": "Free radical toiri hoy normal metabolism e, U V light ebong X-ray diye water theke, inflammation e leukocyte diye, carbon tetrachloride er moto chemical theke, iron ebong copper diye Fenton reaction e, ebong nitric oxide theke.",
+  "para": 147,
+  "para_end": true,
+  "start": 1407.037,
+  "end": 1423.069,
+  "segs": 6
+ },
+ {
+  "text": "Hydroxyl radical shobcheye reactive.",
+  "para": 148,
+  "para_end": false,
+  "start": 1424.341,
+  "end": 1426.161,
+  "segs": 1
+ },
+ {
+  "text": "Iron thakle Fenton reaction e hydroxyl radical beshi toiri hoy.",
+  "para": 148,
+  "para_end": true,
+  "start": 1426.778,
+  "end": 1430.135,
+  "segs": 1
+ },
+ {
+  "text": "Free radical chemical injury, radiation injury, reperfusion injury ebong aging e damage kore.",
+  "para": 149,
+  "para_end": false,
+  "start": 1430.972,
+  "end": 1436.499,
+  "segs": 2
+ },
+ {
+  "text": "Abar phagocyte free radical diyei microbe kill kore.",
+  "para": 149,
+  "para_end": true,
+  "start": 1437.238,
+  "end": 1439.838,
+  "segs": 1
+ },
+ {
+  "text": "Effects of Free Radicals.",
+  "para": 150,
+  "para_end": true,
+  "start": 1440.748,
+  "end": 1442.126,
+  "segs": 1
+ },
+ {
+  "text": "Free radical er target tin ta: lipid, protein, D N A.",
+  "para": 151,
+  "para_end": true,
+  "start": 1442.951,
+  "end": 1447.022,
+  "segs": 4
+ },
+ {
+  "text": "Ek, lipid peroxidation.",
+  "para": 152,
+  "para_end": false,
+  "start": 1447.876,
+  "end": 1449.814,
+  "segs": 2
+ },
+ {
+  "text": "Free radical membrane fatty acid e attack kore.",
+  "para": 152,
+  "para_end": false,
+  "start": 1450.609,
+  "end": 1452.825,
+  "segs": 1
+ },
+ {
+  "text": "Peroxide toiri hoye pasher fatty acid eo attack kore.",
+  "para": 152,
+  "para_end": false,
+  "start": 1453.517,
+  "end": 1455.891,
+  "segs": 1
+ },
+ {
+  "text": "Chain reaction e damage chhoriye pore, etake bole propagation.",
+  "para": 152,
+  "para_end": true,
+  "start": 1456.542,
+  "end": 1459.966,
+  "segs": 2
+ },
+ {
+  "text": "Dui, protein damage.",
+  "para": 153,
+  "para_end": false,
+  "start": 1460.83,
+  "end": 1462.353,
+  "segs": 2
+ },
+ {
+  "text": "Amino acid oxidation, protein-protein cross-link ebong protein fragmentation hoy.",
+  "para": 153,
+  "para_end": true,
+  "start": 1462.968,
+  "end": 1467.486,
+  "segs": 2
+ },
+ {
+  "text": "Tin, D N A damage.",
+  "para": 154,
+  "para_end": false,
+  "start": 1468.321,
+  "end": 1469.762,
+  "segs": 1
+ },
+ {
+  "text": "D N A strand break, cross-link ebong adduct formation hoy.",
+  "para": 154,
+  "para_end": false,
+  "start": 1470.326,
+  "end": 1473.647,
+  "segs": 2
+ },
+ {
+  "text": "D N A damage theke mutation hote pare.",
+  "para": 154,
+  "para_end": true,
+  "start": 1474.298,
+  "end": 1476.046,
+  "segs": 1
+ },
+ {
+  "text": "Free radical er source ebong removal er moddhe balance thakte hobe.",
+  "para": 155,
+  "para_end": false,
+  "start": 1476.985,
+  "end": 1479.965,
+  "segs": 1
+ },
+ {
+  "text": "Normal obosthay antioxidant ebong enzyme free radical remove kore dey, tai damage hoy na.",
+  "para": 155,
+  "para_end": false,
+  "start": 1480.751,
+  "end": 1485.648,
+  "segs": 2
+ },
+ {
+  "text": "Kintu free radical production beshi hole ba antioxidant kom hole oxidative stress hoy.",
+  "para": 155,
+  "para_end": false,
+  "start": 1486.288,
+  "end": 1491.121,
+  "segs": 1
+ },
+ {
+  "text": "Oxidative stress theke lipid, protein ebong D N A damage hoy.",
+  "para": 155,
+  "para_end": false,
+  "start": 1491.935,
+  "end": 1495.311,
+  "segs": 1
+ },
+ {
+  "text": "Aging, chemical injury ebong radiation injury te oxidative stress er role ache.",
+  "para": 155,
+  "para_end": false,
+  "start": 1496.127,
+  "end": 1500.282,
+  "segs": 1
+ },
+ {
+  "text": "Abar phagocyte er respiratory burst e free radical diye microbe killing hoy, tai free radical er physiological role o ache.",
+  "para": 155,
+  "para_end": true,
+  "start": 1500.964,
+  "end": 1507.466,
+  "segs": 2
+ },
+ {
+  "text": "Removal of Free Radicals.",
+  "para": 156,
+  "para_end": true,
+  "start": 1508.384,
+  "end": 1509.863,
+  "segs": 1
+ },
+ {
+  "text": "Body free radical remove kore koyek bhabe.",
+  "para": 157,
+  "para_end": false,
+  "start": 1510.654,
+  "end": 1512.587,
+  "segs": 1
+ },
+ {
+  "text": "Kichu free radical spontaneously decay kore.",
+  "para": 157,
+  "para_end": false,
+  "start": 1513.301,
+  "end": 1515.406,
+  "segs": 1
+ },
+ {
+  "text": "Antioxidant, vitamin E, vitamin A, vitamin C ebong glutathione, free radical ke neutralize kore.",
+  "para": 157,
+  "para_end": false,
+  "start": 1516.147,
+  "end": 1522.643,
+  "segs": 2
+ },
+ {
+  "text": "Iron ebong copper ke transferrin, ferritin, lactoferrin ebong ceruloplasmin diye bind kore rakha hoy, jate R O S kom toiri hoy.",
+  "para": 157,
+  "para_end": true,
+  "start": 1523.542,
+  "end": 1531.22,
+  "segs": 2
+ },
+ {
+  "text": "Enzyme o ache.",
+  "para": 158,
+  "para_end": false,
+  "start": 1532.132,
+  "end": 1532.843,
+  "segs": 1
+ },
+ {
+  "text": "Catalase hydrogen peroxide ke oxygen ebong water e bhenge dey.",
+  "para": 158,
+  "para_end": false,
+  "start": 1533.608,
+  "end": 1536.768,
+  "segs": 1
+ },
+ {
+  "text": "Superoxide dismutase superoxide ke hydrogen peroxide e convert kore.",
+  "para": 158,
+  "para_end": false,
+  "start": 1537.482,
+  "end": 1541.018,
+  "segs": 1
+ },
+ {
+  "text": "Glutathione peroxidase hydrogen peroxide ke water e convert kore.",
+  "para": 158,
+  "para_end": true,
+  "start": 1541.683,
+  "end": 1545.651,
+  "segs": 1
+ },
+ {
+  "text": "Shesh kotha: cell prothome adaptation kore, adaptation fail korle injury hoy, A T P ebong membrane damage hole reversible theke irreversible hoy, shesh e cell death.",
+  "para": 159,
+  "para_end": false,
+  "start": 1546.684,
+  "end": 1558.234,
+  "segs": 4
+ },
+ {
+  "text": "Definition, causes, hypoxia-ischaemia difference, hallmark, mechanism ebong free radical, ei ongsho gula porishkar thakle cell injury r puro chapter tai porishkar thakbe.",
+  "para": 159,
+  "para_end": true,
+  "start": 1558.79,
+  "end": 1570.83,
+  "segs": 7
+ }
+]
